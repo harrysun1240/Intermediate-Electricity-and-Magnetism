@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <title>How J, A and B are related</title>
+  <rect width="760" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="#6b7280" stroke-width="1.4">
+    <line x1="348.8" y1="126.1" x2="143.6" y2="347.7" marker-end="url(#arr)"/>
+    <line x1="161.2" y1="363.9" x2="366.4" y2="142.3" marker-end="url(#arr)"/>
+    <line x1="411.2" y1="126.1" x2="616.4" y2="347.7" marker-end="url(#arr)"/>
+    <line x1="598.8" y1="363.9" x2="393.6" y2="142.3" marker-end="url(#arr)"/>
+    <line x1="162" y1="368" x2="598" y2="368" marker-end="url(#arr)"/>
+    <line x1="598" y1="392" x2="162" y2="392" marker-end="url(#arr)"/>
+    <circle cx="380" cy="110" r="34"/>
+    <circle cx="130" cy="380" r="34"/>
+    <circle cx="630" cy="380" r="34"/>
+  </g>
+  <g fill="#111827">
+    <text x="24" y="32" font-size="16" font-weight="bold">J, A and B form a triangle: each arrow gets one from another</text>
+    <text x="380" y="117" text-anchor="middle" font-size="20" font-weight="bold">J</text>
+    <text x="130" y="387" text-anchor="middle" font-size="20" font-weight="bold">A</text>
+    <text x="630" y="387" text-anchor="middle" font-size="20" font-weight="bold">B</text>
+    <text x="318" y="152" text-anchor="end">A(r) = (μ₀/4π) ∫ J(r′) / |r − r′| d³r′</text>
+    <text x="276" y="258">∇²A = −μ₀J</text>
+    <text x="462" y="152">B(r) = (μ₀/4π) ∫ [J(r′) × (r − r′)]</text>
+    <text x="462" y="171">/ |r − r′|³ d³r′</text>
+    <text x="480" y="250" text-anchor="end">∇ × B = μ₀J</text>
+    <text x="480" y="269" text-anchor="end">∇·B = 0</text>
+    <text x="380" y="357" text-anchor="middle">B = ∇ × A,  ∇·A = 0</text>
+    <text x="380" y="414" text-anchor="middle">∮ A·dl = ∫ B·da</text>
+  </g>
+</svg>
